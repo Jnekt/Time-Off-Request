@@ -1,0 +1,8 @@
+{
+    "Jon" : {
+    "LeaveBalance": {
+        "SickTime": 10,
+        "VacationTime": 5
+        }
+    }
+}
